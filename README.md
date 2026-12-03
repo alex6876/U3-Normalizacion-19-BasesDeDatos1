@@ -22,4 +22,5 @@ Este repositorio documenta el proceso de normalizacion relacional aplicado a mod
 
 
 
-![Uploading Unidad 3 Ejercicio 19.drawio.png…]()
+<img width="3315" height="2240" alt="Unidad 3 Ejercicio 19 drawio" src="https://github.com/user-attachments/assets/cfade8b2-191c-456c-a827-adaa51ac3935" />
+
